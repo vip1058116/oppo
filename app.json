@@ -2,20 +2,20 @@
 {
     "urls": [
         {
-            "url": "https://www-api-cdn.u2378710.nyat.app:22088/vip1058/oppo/raw/branch/main/gxfcm.json",
-            "name": "恭喜发财猫"
+            "url": "http://www.饭太硬.net/tv",
+            "name": "今天吃啥饭"
         }, 
-        {
-            "url": "https://www-api-cdn.u2378710.nyat.app:22088/vip1058/oppo/raw/branch/main/gxfcf.json",
-            "name": "恭喜发财饭"
-        },
         {
             "url": "http://肥猫.net/tv",
             "name": "加菲猫"
         },
         {
-            "url": "http://www.饭太硬.net/tv",
-            "name": "开饭了"
+            "url": "https://www-api-cdn.u2378710.nyat.app:22088/vip1058/oppo/raw/branch/main/gxfcm.json",
+            "name": "恭喜发财猫"
+        },
+        {
+            "url": "https://www-api-cdn.u2378710.nyat.app:22088/vip1058/oppo/raw/branch/main/gxfcf.json",
+            "name": "恭喜发财饭"
         },
         {
             "url": "https://yydsys.netlify.app/config.json",
