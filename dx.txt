@@ -77,12 +77,12 @@ CCTV-4K,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8
 
 
 本地频道,#genre#
-洛阳综合频道,http://222.85.81.15:6060/PLTV1/1840/index.m3u8?icpid=dxrm1&servicetype=
-洛阳科教频道,http://222.85.81.15:6060/PLTV1/1860/index.m3u8?icpid=dxrm1&servicetype=
-洛阳文旅频道,http://222.85.81.15:6060/PLTV1/1880/index.m3u8?icpid=dxrm1&servicetype=
+洛阳综合,http://222.85.81.15:6060/PLTV1/1840/index.m3u8?icpid=dxrm1&servicetype=
+洛阳科教,http://222.85.81.15:6060/PLTV1/1860/index.m3u8?icpid=dxrm1&servicetype=
+洛阳文旅,http://222.85.81.15:6060/PLTV1/1880/index.m3u8?icpid=dxrm1&servicetype=
 河南卫视,http://219.150.217.47:6610/PLTV1/580/index.m3u8?icpid=dxrm1
-都市频道,http://219.150.217.47:6610/PLTV1/600/index.m3u8?icpid=dxrm1
-民生频道,http://219.150.217.47:6610/PLTV1/620/index.m3u8?icpid=dxrm1
+河南都市频道,http://219.150.217.47:6610/PLTV1/600/index.m3u8?icpid=dxrm1
+河南民生频道,http://219.150.217.47:6610/PLTV1/620/index.m3u8?icpid=dxrm1
 法治频道,http://219.150.217.47:6610/PLTV1/640/index.m3u8?icpid=dxrm1
 电视剧频道,http://219.150.217.47:6610/PLTV1/660/index.m3u8?icpid=dxrm1
 河南国际,http://219.150.217.47:6610/PLTV1/680/index.m3u8?icpid=dxrm1
