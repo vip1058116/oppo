@@ -515,9 +515,9 @@
         {
             "name": "develop202",
             "type": 0,
-            "url": "https://gh.llkk.cc/http://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
+            "url": "https://www-api-cdn.u2378710.nyat.app:22088/vip1058/oppo/raw/branch/main/dx.txt",
             "playerType": 2,
-            "epg": "http://diyp5.112114.xyz/?ch={name}&date={date}",
+            "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
             "logo": "https://epg.112114.xyz/logo/{name}.png"
         }
     ],
