@@ -76,7 +76,7 @@ CCTV-4K,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8
 西藏卫视,http://219.150.217.47:6610/PLTV1/1640/index.m3u8?icpid=dxrm1
 
 
-本地频道
+本地频道,#genre#
 洛阳综合频道,http://222.85.81.15:6060/PLTV1/1840/index.m3u8?icpid=dxrm1&servicetype=
 洛阳科教频道,http://222.85.81.15:6060/PLTV1/1860/index.m3u8?icpid=dxrm1&servicetype=
 洛阳文旅频道,http://222.85.81.15:6060/PLTV1/1880/index.m3u8?icpid=dxrm1&servicetype=
@@ -98,7 +98,7 @@ CCTV-4K,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8
 棋牌汇,http://219.150.217.47:6610/PLTV1/900/index.m3u8?icpid=dxrm1
 调节剧场,http://219.150.217.47:6610/PLTV1/920/index.m3u8?icpid=dxrm1
 
-市级频道
+市级频道,#genre#
 郑州电视,http://219.150.217.47:6610/PLTV1/1680/index.m3u8?icpid=dxrm1
 商都频道,http://219.150.217.47:6610/PLTV1/1700/index.m3u8?icpid=dxrm1
 文体旅游,http://219.150.217.47:6610/PLTV1/1720/index.m3u8?icpid=dxrm1
@@ -141,7 +141,7 @@ CCTV-4K,http://222.85.69.6/PLTV/88888888/224/3221227244/index.m3u8
 华龙有线,http://123.160.108.7:6610/PLTV1/190045/1.m3u8?
 鲁山新闻,http://123.160.108.7:6610/PLTV1/190053/1.m3u8?
 
-少儿卡通频道
+少儿卡通频道,#genre#
 金鹰卡通,http://219.150.217.47:6610/PLTV1/1540/index.m3u8?icpid=dxrm1
 嘉佳卡通,http://219.150.217.47:6610/PLTV1/1560/index.m3u8?icpid=dxrm1
 卡酷少儿,http://219.150.217.47:6610/PLTV1/1580/index.m3u8?icpid=dxrm1
